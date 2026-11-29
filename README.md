@@ -1,6 +1,17 @@
 # 안녕하세요, 임지현입니다 👋
 
-Java와 Spring Boot로 백엔드 개발을 공부하고 있습니다. 카카오엔터프라이즈 현장실습에서 CloudTrail 로그를 처리하는 Java 기반 ETL 파이프라인과 Kubernetes 배치를 구현했습니다. 현재 가천대학교 IT 창업 동아리 Leets 8기 백엔드 파트에서 활동하고 있습니다.
+Java와 Spring Boot로 백엔드 개발을 공부하고 있습니다. 카카오엔터프라이즈 현장실습에서 CloudTrail 로그 ETL 파이프라인을 구현하고 Kubernetes 배치로 실행했습니다. 백엔드 개발부터 클라우드 환경의 배포까지 경험을 넓혀가고 있습니다.
+
+## 🏢 카카오엔터프라이즈 현장실습
+
+PaaS실 데이터플랫폼개발팀 · **2026.03 – 2026.06**
+
+- **팀 기여:** KakaoCloud Engine for Kubernetes(KEP) 가이드의 오류와 모호한 설명을 찾아 팀에 공유하고 개선에 기여
+- **개인 프로젝트:** [Java·Kubernetes 기반 CloudTrail 로그 ETL 파이프라인](https://github.com/ji-hyeon-im/cloudtrail-etl-pipeline)을 구현해 CloudTrail 로그를 집계하고 MySQL 데이터 마트에 적재. Kubernetes 배치로 실행
+- **애자일 협업:** 주차별 티켓에 따라 실습을 진행하고, 매주 실습 과정과 4Ls·KPT 회고를 공유. Jira 칸반 티켓을 함께 확인하는 팀 데일리·위클리 스크럼에 참여해 진행 상황을 공유
+- **자료구조 멘토링:** Java를 깊이 이해하기 위해 스택·큐·연결 리스트의 동작 원리를 의사 코드로 정리하고 직접 구현. 관련 알고리즘 문제를 풀고, 이해한 내용을 화이트보드에 그려 멘토에게 설명하며 점검
+- **PaaS실 Docker·Kubernetes 스터디:** 실습 동기 및 멘토와 가이드에 따라 클라우드 네이티브 구조와 컨테이너화 기초를 학습·실습하고, 내용을 발표해 피드백을 받음
+- **데이터플랫폼개발팀 Claude Code 스터디:** 팀 내 개발자·기획자와 매주 Claude Code 활용법을 학습하고 내용을 발표
 
 ## 🎓 학력
 
@@ -37,33 +48,21 @@ Java와 Spring Boot로 백엔드 개발을 공부하고 있습니다. 카카오�
 ![Notion](https://img.shields.io/badge/Notion-000000?logo=notion&logoColor=white)
 ![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)
 
-
-## 🤝 활동 및 경험
-
-### 카카오엔터프라이즈 현장실습
-소속: PaaS실 데이터플랫폼개발팀
-**2026.03 – 2026.06**
-
-- **KakaoCloud Engine for Kubernetes(KEP) 가이드 개선:** 관리형 Kubernetes 서비스 가이드의 오류와 모호한 설명을 찾아 팀에 공유하고 개선에 기여
-- **애자일 협업 프로세스 경험:** 주차별 티켓에 따라 실습을 진행하고, 매주 실습 과정과 4Ls·KPT 회고를 공유. Jira 칸반 티켓을 함께 확인하는 팀 데일리,위클리 스크럼에 참여해 진행 상황을 공유
-- **자료구조 멘토링:** 팀의 주 언어인 Java를 깊이 이해하기 위해 스택·큐·연결 리스트의 동작 원리를 의사 코드로 정리하고 직접 구현. 관련 알고리즘 문제를 풀고, 이해한 내용을 화이트보드에 그려 멘토에게 설명하며 점검
-- **PaaS실 Docker·Kubernetes 스터디:** 실습 동기 및 멘토와 클라우드 네이티브 구조와 컨테이너화 기초 학습
-- **데이터플랫폼개발팀 Claude Code 스터디:** 팀 내 개발자·기획자와 매주 Claude Code 활용법을 학습하고, 학습 내용을 발표
-
+## 🤝 활동
 
 ### 가천대학교 IT 창업 동아리 Leets 8기 백엔드 파트
-**2026.09 – 현재**
 
+**2026.09 – 현재**
 
 ## 🚀 주요 프로젝트
 
 ### [Java·Kubernetes 기반 CloudTrail 로그 ETL 파이프라인](https://github.com/ji-hyeon-im/cloudtrail-etl-pipeline)
 
 **2026.05 – 2026.06 · 7주 · 현장실습 개인 개발 프로젝트**
-- 개발 과정에서 변경 사항을 Pull Request로 공유하고, 멘토 리뷰와 피드백을 반영해 개선했습니다.
+
+개발 과정에서 변경 사항을 Pull Request로 공유하고, 멘토 리뷰와 피드백을 반영해 개선했습니다.
 
 카카오클라우드 Object Storage의 CloudTrail 로그를 집계해 MySQL 데이터 마트에 적재하고, Kubernetes 배치와 Superset 대시보드로 데이터 처리 및 활용 흐름을 구성했습니다.
-
 
 - Gzip 로그를 디스크에 저장하지 않고 스트리밍 방식으로 파싱하고, 집계 결과를 MySQL에 일괄 적재
 - 날짜별 데이터를 트랜잭션으로 교체해 재실행 시 멱등성을 고려하고, 실패 시 롤백하도록 구성
@@ -80,6 +79,7 @@ Java와 Spring Boot로 백엔드 개발을 공부하고 있습니다. 카카오�
 - AWS Certified Cloud Practitioner · AWS · 2025.08.16
 
 ---
+
 ## 📬 연락처
 
 - 이메일: [imj557@naver.com](mailto:imj557@naver.com)
