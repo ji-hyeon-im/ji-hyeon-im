@@ -85,7 +85,7 @@
 
 - AWS Certified Solutions Architect – Associate · AWS · 2026.08.21
 - Practitioner KakaoCloud Essentials · 카카오엔터프라이즈 · 2026.04.24
-- AWS Certified Cloud Practitioner · AWS · 2025.08.16
+- AWS Certified Cloud Practitioner - Foundational · AWS · 2025.08.16
 
 ## 📫 Contact
 
