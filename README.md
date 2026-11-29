@@ -37,6 +37,24 @@ Java와 Spring Boot로 백엔드 개발을 공부하고 있습니다. 카카오�
 ![Notion](https://img.shields.io/badge/Notion-000000?logo=notion&logoColor=white)
 ![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)
 
+
+## 🤝 활동 및 경험
+
+### 카카오엔터프라이즈 현장실습
+소속: PaaS실 데이터플랫폼개발팀
+**2026.03 – 2026.06**
+
+- **KakaoCloud Engine for Kubernetes(KEP) 가이드 개선:** 관리형 Kubernetes 서비스 가이드의 오류와 모호한 설명을 찾아 팀에 공유하고 개선에 기여
+- **애자일 협업 프로세스 경험:** 주차별 티켓에 따라 실습을 진행하고, 매주 실습 과정과 4Ls·KPT 회고를 공유. Jira 칸반 티켓을 함께 확인하는 팀 데일리,위클리 스크럼에 참여해 진행 상황을 공유
+- **자료구조 멘토링:** 팀의 주 언어인 Java를 깊이 이해하기 위해 스택·큐·연결 리스트의 동작 원리를 의사 코드로 정리하고 직접 구현. 관련 알고리즘 문제를 풀고, 이해한 내용을 화이트보드에 그려 멘토에게 설명하며 점검
+- **PaaS실 Docker·Kubernetes 스터디:** 실습 동기 및 멘토와 클라우드 네이티브 구조와 컨테이너화 기초 학습
+- **데이터플랫폼개발팀 Claude Code 스터디:** 팀 내 개발자·기획자와 매주 Claude Code 활용법을 학습하고, 학습 내용을 발표
+
+
+### 가천대학교 IT 창업 동아리 Leets 8기 백엔드 파트
+**2026.09 – 현재**
+
+
 ## 🚀 주요 프로젝트
 
 ### [Java·Kubernetes 기반 CloudTrail 로그 ETL 파이프라인](https://github.com/ji-hyeon-im/cloudtrail-etl-pipeline)
@@ -54,22 +72,6 @@ Java와 Spring Boot로 백엔드 개발을 공부하고 있습니다. 카카오�
 - 약 470만 건의 로그를 바탕으로 Overview·Monthly·Daily 대시보드를 구성하고, 인덱스를 추가해 조회 타임아웃에 대응
 
 **기술:** Java 25 · Gradle 9.3 · JUnit 5 · MySQL (JDBC) · Docker · Kubernetes · Apache Superset
-
-## 🤝 활동 및 경험
-
-### 카카오엔터프라이즈 현장실습
-소속: PaaS실 데이터플랫폼개발팀
-**2026.03 – 2026.06**
-
-- **KakaoCloud Engine for Kubernetes(KEP) 가이드 개선:** 관리형 Kubernetes 서비스 가이드의 오류와 모호한 설명을 찾아 팀에 공유하고 개선에 기여
-- **애자일 협업 프로세스 경험:** 주차별 티켓에 따라 실습을 진행하고, 매주 실습 과정과 4Ls·KPT 회고를 공유. Jira 칸반 티켓을 함께 확인하는 팀 데일리,위클리 스크럼에 참여해 진행 상황을 공유
-- **자료구조 멘토링:** 팀의 주 언어인 Java를 깊이 이해하기 위해 스택·큐·연결 리스트의 동작 원리를 의사 코드로 정리하고 직접 구현. 관련 알고리즘 문제를 풀고, 이해한 내용을 화이트보드에 그려 멘토에게 설명하며 점검
-- **PaaS실 Docker·Kubernetes 스터디:** 실습 동기 및 멘토와 클라우드 네이티브 구조와 컨테이너화 기초 학습
-- **데이터플랫폼개발팀 Claude Code 스터디:** 팀 내 개발자·기획자와 매주 Claude Code 활용법을 학습하고, 학습 내용을 발표
-
-
-### 가천대학교 IT 창업 동아리 Leets 8기 백엔드 파트
-**2026.09 – 현재**
 
 ## 🏅 자격증
 
