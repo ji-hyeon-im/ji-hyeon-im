@@ -3,7 +3,8 @@
 백엔드와 클라우드를 공부하는 가천대학교 클라우드공학과 학생입니다.<br>
 카카오엔터프라이즈 현장실습에서 Java 로그 ETL과 Kubernetes 배치를 구현했고, 팀 프로젝트에서 가상 피팅 백엔드 모듈과 추천 속도 개선을 맡았습니다.
 
-[Email](mailto:imj557@naver.com) · [Velog](https://velog.io/@ji-hyeon-im/posts)
+[![Email](https://img.shields.io/badge/Email-03C75A?logo=naver&logoColor=white)](mailto:imj557@naver.com)
+[![Velog](https://img.shields.io/badge/Velog-20C997?logo=velog&logoColor=white)](https://velog.io/@ji-hyeon-im/posts)
 
 ## 💼 Experience
 
@@ -36,8 +37,12 @@
 
 ## 🛠 Skills
 
-- **Backend:** Java, Spring Boot, JUnit 5, MySQL, PostgreSQL
-- **Infra:** Docker, Kubernetes, KakaoCloud
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
 
 ## 🎓 Education & Certificates
 
