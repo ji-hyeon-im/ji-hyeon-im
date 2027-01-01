@@ -25,7 +25,7 @@
 
 ### 2. 가천대학교 IT 창업 동아리 Leets 8기 백엔드 파트 (2026.09 – 현재)
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 ### [Java·Kubernetes 기반 CloudTrail 로그 ETL 파이프라인](https://github.com/ji-hyeon-im/cloudtrail-etl-pipeline)
 
@@ -42,6 +42,20 @@
 
 **기술:** Java 25 · Gradle 9.3 · JUnit 5 · MySQL JDBC · Docker · Kubernetes · Apache Superset
 
+### [FitMe: 옷장 기반 코디 추천 · AI 가상 피팅 서비스](https://github.com/CloudAndEngineer/p-project)
+
+**2026.11 – 2026.12 · 가천대학교 P-실무프로젝트 (3인 팀)** · [서비스](https://p-project-iota.vercel.app) · [내 PR](https://github.com/CloudAndEngineer/p-project/pulls?q=is%3Apr+author%3Aji-hyeon-im)
+
+가진 옷으로 코디를 추천하고 아바타에 입혀 보는 모바일 웹입니다. 기획 · 문서 주 담당으로 참여하면서, 가상 피팅 백엔드 모듈과 추천 속도 개선을 구현했습니다.
+
+- 추천 엔진의 계산 후보와 반복 계산을 줄여, 옷 115벌 기준 추천 시간을 10초에서 0.11초로 단축 ([PR #87](https://github.com/CloudAndEngineer/p-project/pull/87), 로컬 측정)
+- 실측 최대 49초 걸린 외부 AI 호출을 PostgreSQL 작업 테이블로 비동기 처리하고, 조건부 `UPDATE`로 상태 조회가 겹치지 않게 구성
+- 같은 코디는 저장된 결과를 재사용하고, 사용자별 하루 생성 횟수를 제한
+- 사진 기반 체격 추정을 공개 데이터 2,502명으로 시험해, 정확도가 낮고 같은 사람도 사진에 따라 결과가 바뀌는 것을 확인한 뒤 직접 선택 방식으로 전환
+- PRD와 팀 협업 규칙을 작성하고 스크럼을 진행. 문서 작성과 구현에 Claude Code를 활용
+
+**기술:** Java 21 · Spring Boot 4.1 · PostgreSQL · Flyway · JUnit · Testcontainers
+
 ## 🔎 Main Tools
 
 **Backend**  
@@ -52,6 +66,7 @@
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?logo=gradle&logoColor=white)
 ![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?logo=junit5&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 
 **Cloud & Infrastructure**  
 
