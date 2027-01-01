@@ -10,7 +10,7 @@
 
 **카카오엔터프라이즈 PaaS실 데이터플랫폼개발팀 현장실습** · 2026.03 – 2026.06
 - 개인 프로젝트로 CloudTrail 로그 ETL 파이프라인을 구현하고 멘토의 PR 리뷰를 반영
-- KakaoCloud Kubernetes 가이드를 실습하며 찾은 오류와 모호한 설명을 팀에 공유
+- KakaoCloud Kubernetes 가이드를 실습하며 찾은 오류와 모호한 설명을 팀에 공유해 문서 수정에 기여
 - 개발자·기획자와 함께한 팀 Claude Code 스터디에서 MCP 종류와 에이전트 팀 구성 방식을 발표
 - PaaS실 실습 동기들과 5주간 Docker·Kubernetes를 실습하고, 매주 멘토 앞에서 발표
 
